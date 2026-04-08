@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "ind2.2_var8_koscheev/1.0.0": {
+        "runtime": {
+          "ind2.2_var8_koscheev.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ind2.2_var8_koscheev/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
